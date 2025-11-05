@@ -1,5 +1,5 @@
 [project]
-name = "carbother-of-cyclopropenes"
+name = "carboether-of-cyclopropenes"
 version = "0.1.0"
 description = "Code for 'Stereoselective Palladium-Catalyzed Carboetherification of Cyclopropenes via a Tethering Strategy'"
 readme = "README.md"
